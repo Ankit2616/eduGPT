@@ -1,0 +1,7 @@
+# Ignore trained model files
+*.pt
+src/models/*.pt
+
+# Python cache
+__pycache__/
+*.pyc
