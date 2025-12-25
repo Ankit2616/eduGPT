@@ -1,4 +1,4 @@
----
+***
 # **eduGPT: Character-Level Transformer Language Model**
 
 ## **Project Overview**
@@ -11,7 +11,7 @@ Unlike word-level language models, **eduGPT operates at the character level**, l
 
 This makes eduGPT well-suited as an **educational and experimental project**, connecting theoretical transformer concepts with hands-on implementation.
 
----
+***
 
 <div style="text-align: center;">
   <img src="./image.png" alt="Preview" style="width: 64%;">
@@ -30,7 +30,7 @@ The architecture and design choices of eduGPT are inspired by the following foun
 - **Improving Neural Networks by Preventing Co-Adaptation of Feature Detectors** – Hinton et al. (2012)(https://arxiv.org/pdf/1207.0580):
 	- Proposed **dropout** as a regularization technique to reduce overfitting and improve generalization.
 
----
+***
 
 ## **Core Concepts**
 
@@ -58,7 +58,7 @@ The architecture and design choices of eduGPT are inspired by the following foun
 - Improve training **stability** and **convergence**.
 - Enable **deeper networks** without vanishing gradients.
 
----
+***
 
 ## **Hyperparameters**
 
@@ -74,7 +74,7 @@ The architecture and design choices of eduGPT are inspired by the following foun
 - **n_embd** – Embedding dimension
 - **dropout** – Dropout probability
 
----
+***
 
 ## **Model Components**
 
@@ -104,7 +104,7 @@ A position-wise neural network applied independently to each character embedding
 	- Forward propagation with loss computation
 	- Autoregressive text generation from a given context
 
----
+***
 
 ## **Training Pipeline**
 
@@ -123,7 +123,7 @@ A position-wise neural network applied independently to each character embedding
 
 Periodic evaluation monitors **overfitting and convergence**
 
----
+***
 
 ## **Usage**
 
@@ -132,7 +132,7 @@ Periodic evaluation monitors **overfitting and convergence**
 3. Execute **main.py** to generate text
 4. **Pretrained weights** can be loaded to skip training
 
----
+***
 
 ## **Sample Generated Text**
 
@@ -194,7 +194,7 @@ To put the voice.
 
 This demonstrates that **meaningful structure can emerge from purely character-based learning**.
 
----
+***
 
 ## **Training Statistics (Excerpt)**
 
@@ -214,7 +214,7 @@ step  2000: train loss 1.1038, test loss 1.4972
 
 Training loss steadily decreases, while validation loss stabilizes, indicating learned structure with limited semantic depth—expected for character-level models.
 
----
+***
 
 ## **Future Improvements**
 
@@ -227,7 +227,7 @@ Possible extensions to eduGPT include:
 - **Mixed-precision (FP16) training**
 - **Scaling to larger datasets and deeper models**
 
----
+***
 
 ## **Conclusion**
 
